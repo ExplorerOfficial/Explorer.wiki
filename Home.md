@@ -1,1 +1,1 @@
-Welcome to the Explorer wiki! Pretty soon, I'll post Explorer's Wikipedia on there that goes over everything.
+Explorer is a mobile app that contains space launch and rocket information. The goal of the app is to share updates, and keep people informed about the most important space missions.
